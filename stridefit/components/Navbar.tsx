@@ -3,6 +3,7 @@ import Logo from "@/components/Logo";
 
 const links = [
   { href: "/guides", label: "Guides" },
+  { href: "/training-plans", label: "Training Plans" },
   { href: "/events", label: "Events" },
   { href: "/exercises", label: "Exercises" },
   { href: "/calculators/tdee", label: "TDEE Calculator" },

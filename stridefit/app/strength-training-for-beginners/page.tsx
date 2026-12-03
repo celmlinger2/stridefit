@@ -250,7 +250,15 @@ export default function StrengthTrainingForBeginnersPage() {
             of people do. Strength training rewards boring consistency far more
             than novelty. When the plan eventually feels easy at weights you
             own, that&apos;s a good problem, and it means you&apos;ve stopped
-            being a beginner.
+            being a beginner. If you&apos;d rather follow the next step as a
+            written-out schedule, our{" "}
+            <Link
+              href="/beginner-strength-plan"
+              className="font-semibold text-brand-600 hover:underline"
+            >
+              Beginner Strength Plan
+            </Link>{" "}
+            lays out six weeks of this same A/B structure, session by session.
           </p>
         </section>
 

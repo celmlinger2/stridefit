@@ -212,6 +212,14 @@ export default function BeginnerBodyweightWorkoutPage() {
             ))}
           </div>
           <p className="mt-4 leading-relaxed text-muted">
+            This plan also lives on its own page — the{" "}
+            <Link
+              href="/bodyweight-at-home-plan"
+              className="font-semibold text-brand-600 hover:underline"
+            >
+              Bodyweight at Home Plan
+            </Link>{" "}
+            — if you want a clean week-by-week schedule to bookmark or print.
             After Week 4, keep cycling: add reps, then graduate another
             exercise. When several moves have reached their harder versions,
             you&apos;re ready for the fuller program in our{" "}

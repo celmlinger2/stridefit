@@ -19,6 +19,7 @@ export default function Footer() {
             <div className="flex flex-col gap-2">
               <p className="font-mono text-xs uppercase tracking-[0.2em] text-brand-400">Tools</p>
               <Link href="/exercises" className="text-cream/70 hover:text-white">Exercise library</Link>
+              <Link href="/training-plans" className="text-cream/70 hover:text-white">Training plans</Link>
               <Link href="/events" className="text-cream/70 hover:text-white">Race events</Link>
               <Link href="/calculators/tdee" className="text-cream/70 hover:text-white">TDEE calculator</Link>
               <Link href="/calculators/macros" className="text-cream/70 hover:text-white">Macro calculator</Link>
@@ -28,6 +29,9 @@ export default function Footer() {
               <p className="font-mono text-xs uppercase tracking-[0.2em] text-brand-400">Guides</p>
               <Link href="/beginners-guide-to-running-walking" className="text-cream/70 hover:text-white">Beginner&apos;s running guide</Link>
               <Link href="/beginner-5k-training-plan" className="text-cream/70 hover:text-white">8-week 5K training plan</Link>
+              <Link href="/beginner-10k-training-plan" className="text-cream/70 hover:text-white">10-week 10K training plan</Link>
+              <Link href="/beginner-strength-plan" className="text-cream/70 hover:text-white">Beginner strength plan</Link>
+              <Link href="/bodyweight-at-home-plan" className="text-cream/70 hover:text-white">Bodyweight at home plan</Link>
               <Link href="/how-to-track-macros" className="text-cream/70 hover:text-white">How to track macros</Link>
               <Link href="/calories-to-lose-weight" className="text-cream/70 hover:text-white">Calories to lose weight</Link>
               <Link href="/strength-training-for-beginners" className="text-cream/70 hover:text-white">Strength training for beginners</Link>

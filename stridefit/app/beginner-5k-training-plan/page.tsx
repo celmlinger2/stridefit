@@ -437,8 +437,15 @@ export default function Beginner5kPlanPage() {
             </li>
             <li>
               <strong className="text-slate-800">A 10K.</strong> The same
-              walk-run approach scales up; most runners are ready to start 10K
-              training 2–3 weeks after their first 5K.
+              approach scales up; most runners are ready to start 10K
+              training 2–3 weeks after their first 5K. Our{" "}
+              <Link
+                href="/beginner-10k-training-plan"
+                className="font-semibold text-brand-700 hover:underline"
+              >
+                10-week beginner 10K plan
+              </Link>{" "}
+              picks up right where this one ends.
             </li>
             <li>
               <strong className="text-slate-800">Enter another one.</strong>{" "}

@@ -24,6 +24,26 @@ const PUBLIC_PAGES = [
     priority: 0.7,
   },
   {
+    route: "/training-plans",
+    changeFrequency: "weekly",
+    priority: 0.8,
+  },
+  {
+    route: "/beginner-strength-plan",
+    changeFrequency: "monthly",
+    priority: 0.7,
+  },
+  {
+    route: "/bodyweight-at-home-plan",
+    changeFrequency: "monthly",
+    priority: 0.7,
+  },
+  {
+    route: "/beginner-10k-training-plan",
+    changeFrequency: "monthly",
+    priority: 0.7,
+  },
+  {
     route: "/how-to-track-macros",
     changeFrequency: "monthly",
     priority: 0.7,
