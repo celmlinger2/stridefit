@@ -118,6 +118,15 @@ export const GUIDES: Guide[] = [
     readMinutes: 7,
   },
   {
+    href: "/protein-for-beginners",
+    category: "Nutrition",
+    title: "Protein for Beginners: How Much Do You Actually Need?",
+    copy: "The floor, the training range in plain grams per pound, what 120 grams looks like on real plates, and the cheapest foods that get you there.",
+    image: "/guides/protein.webp",
+    published: "Dec 9, 2026",
+    readMinutes: 8,
+  },
+  {
     href: "/how-many-days-a-week-should-you-work-out",
     category: "Training",
     title: "How Many Days a Week Should a Beginner Work Out? A Realistic Schedule",
