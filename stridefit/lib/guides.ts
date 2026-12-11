@@ -127,6 +127,15 @@ export const GUIDES: Guide[] = [
     readMinutes: 8,
   },
   {
+    href: "/how-to-stick-to-a-workout-routine",
+    category: "Wellness",
+    title: "How to Stick to a Workout Routine: A Consistency System",
+    copy: "Fixed days, a 10-minute minimum version for bad days, never miss twice, and a 5-minute Sunday review — the system that keeps beginners going.",
+    image: "/guides/consistency.webp",
+    published: "Dec 11, 2026",
+    readMinutes: 8,
+  },
+  {
     href: "/how-many-days-a-week-should-you-work-out",
     category: "Training",
     title: "How Many Days a Week Should a Beginner Work Out? A Realistic Schedule",
