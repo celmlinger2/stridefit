@@ -129,16 +129,16 @@ const jsonLd = {
   author: {
     "@type": "Organization",
     name: "Stride",
-    url: "https://stridefitapp.com",
+    url: "https://www.stridefitapp.com",
   },
   publisher: {
     "@type": "Organization",
     name: "Stride",
-    url: "https://stridefitapp.com",
+    url: "https://www.stridefitapp.com",
   },
   mainEntityOfPage: {
     "@type": "WebPage",
-    "@id": "https://stridefitapp.com/beginner-10k-training-plan",
+    "@id": "https://www.stridefitapp.com/beginner-10k-training-plan",
   },
 };
 

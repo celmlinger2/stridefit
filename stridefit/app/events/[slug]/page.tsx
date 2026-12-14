@@ -5,7 +5,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { EVENTS, findEvent } from "@/lib/events";
 
-const SITE = "https://stridefitapp.com";
+const SITE = "https://www.stridefitapp.com";
 
 export function generateStaticParams() {
   return EVENTS.map((e) => ({ slug: e.slug }));

@@ -23,16 +23,16 @@ const jsonLd = {
   author: {
     "@type": "Organization",
     name: "Stride",
-    url: "https://stridefitapp.com",
+    url: "https://www.stridefitapp.com",
   },
   publisher: {
     "@type": "Organization",
     name: "Stride",
-    url: "https://stridefitapp.com",
+    url: "https://www.stridefitapp.com",
   },
   mainEntityOfPage: {
     "@type": "WebPage",
-    "@id": "https://stridefitapp.com/best-free-fitness-apps-for-beginners",
+    "@id": "https://www.stridefitapp.com/best-free-fitness-apps-for-beginners",
   },
   datePublished: "2026-11-09",
 };

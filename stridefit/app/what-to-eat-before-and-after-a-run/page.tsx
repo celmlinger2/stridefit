@@ -87,16 +87,16 @@ const jsonLd = {
   author: {
     "@type": "Organization",
     name: "Stride",
-    url: "https://stridefitapp.com",
+    url: "https://www.stridefitapp.com",
   },
   publisher: {
     "@type": "Organization",
     name: "Stride",
-    url: "https://stridefitapp.com",
+    url: "https://www.stridefitapp.com",
   },
   mainEntityOfPage: {
     "@type": "WebPage",
-    "@id": "https://stridefitapp.com/what-to-eat-before-and-after-a-run",
+    "@id": "https://www.stridefitapp.com/what-to-eat-before-and-after-a-run",
   },
   datePublished: "2026-10-19",
 };

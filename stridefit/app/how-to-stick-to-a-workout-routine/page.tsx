@@ -80,11 +80,11 @@ export default function StickToWorkoutRoutinePage() {
     "@type": "Article",
     headline: TITLE,
     description: DESCRIPTION,
-    image: "https://stridefitapp.com/guides/consistency.webp",
+    image: "https://www.stridefitapp.com/guides/consistency.webp",
     datePublished: "2026-12-11",
     author: { "@type": "Organization", name: "Stride" },
     publisher: { "@type": "Organization", name: "Stride" },
-    mainEntityOfPage: `https://stridefitapp.com${SLUG}`,
+    mainEntityOfPage: `https://www.stridefitapp.com${SLUG}`,
   };
   const faqJsonLd = {
     "@context": "https://schema.org",

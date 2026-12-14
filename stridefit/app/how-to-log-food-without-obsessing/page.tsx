@@ -60,16 +60,16 @@ const jsonLd = {
   author: {
     "@type": "Organization",
     name: "Stride",
-    url: "https://stridefitapp.com",
+    url: "https://www.stridefitapp.com",
   },
   publisher: {
     "@type": "Organization",
     name: "Stride",
-    url: "https://stridefitapp.com",
+    url: "https://www.stridefitapp.com",
   },
   mainEntityOfPage: {
     "@type": "WebPage",
-    "@id": "https://stridefitapp.com/how-to-log-food-without-obsessing",
+    "@id": "https://www.stridefitapp.com/how-to-log-food-without-obsessing",
   },
   datePublished: "2026-10-26",
 };

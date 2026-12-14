@@ -86,11 +86,11 @@ export default function ProteinForBeginnersPage() {
     "@type": "Article",
     headline: TITLE,
     description: DESCRIPTION,
-    image: "https://stridefitapp.com/guides/protein.webp",
+    image: "https://www.stridefitapp.com/guides/protein.webp",
     datePublished: "2026-12-09",
     author: { "@type": "Organization", name: "Stride" },
     publisher: { "@type": "Organization", name: "Stride" },
-    mainEntityOfPage: `https://stridefitapp.com${SLUG}`,
+    mainEntityOfPage: `https://www.stridefitapp.com${SLUG}`,
   };
   const faqJsonLd = {
     "@context": "https://schema.org",

@@ -22,16 +22,16 @@ const jsonLd = {
   author: {
     "@type": "Organization",
     name: "Stride",
-    url: "https://stridefitapp.com",
+    url: "https://www.stridefitapp.com",
   },
   publisher: {
     "@type": "Organization",
     name: "Stride",
-    url: "https://stridefitapp.com",
+    url: "https://www.stridefitapp.com",
   },
   mainEntityOfPage: {
     "@type": "WebPage",
-    "@id": "https://stridefitapp.com/how-to-choose-your-first-5k-or-10k",
+    "@id": "https://www.stridefitapp.com/how-to-choose-your-first-5k-or-10k",
   },
   datePublished: "2026-11-02",
 };

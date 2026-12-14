@@ -119,7 +119,7 @@ const PUBLIC_PAGES = [
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const siteUrl =
-    process.env.NEXT_PUBLIC_SITE_URL ?? "https://stridefitapp.com";
+    process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.stridefitapp.com";
 
   const staticPages = PUBLIC_PAGES.map((page) => ({
     url: `${siteUrl}${page.route}`,

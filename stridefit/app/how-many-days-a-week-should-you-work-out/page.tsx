@@ -136,11 +136,11 @@ export default function WorkoutSchedulePage() {
     "@type": "Article",
     headline: "How Many Days a Week Should a Beginner Work Out? A Realistic Schedule",
     description: DESCRIPTION,
-    image: "https://stridefitapp.com/guides/workout-schedule.webp",
+    image: "https://www.stridefitapp.com/guides/workout-schedule.webp",
     datePublished: "2026-11-12",
     author: { "@type": "Organization", name: "Stride" },
     publisher: { "@type": "Organization", name: "Stride" },
-    mainEntityOfPage: `https://stridefitapp.com${SLUG}`,
+    mainEntityOfPage: `https://www.stridefitapp.com${SLUG}`,
   };
   const faqJsonLd = {
     "@context": "https://schema.org",
