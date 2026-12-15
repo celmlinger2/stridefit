@@ -136,6 +136,15 @@ export const GUIDES: Guide[] = [
     readMinutes: 8,
   },
   {
+    href: "/dumbbell-workout-for-beginners",
+    category: "Training",
+    title: "Dumbbell Workout for Beginners: A Simple At-Home Routine",
+    copy: "Five basic moves, one pair of dumbbells, three days a week — a full-body at-home routine with starting weights and a simple way to progress.",
+    image: "/guides/dumbbell.webp",
+    published: "Dec 15, 2026",
+    readMinutes: 8,
+  },
+  {
     href: "/how-many-days-a-week-should-you-work-out",
     category: "Training",
     title: "How Many Days a Week Should a Beginner Work Out? A Realistic Schedule",
