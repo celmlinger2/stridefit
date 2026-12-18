@@ -145,6 +145,15 @@ export const GUIDES: Guide[] = [
     readMinutes: 8,
   },
   {
+    href: "/beginner-running-mistakes",
+    category: "Running",
+    title: "9 Beginner Running Mistakes (and How to Fix Them)",
+    copy: "Starting too fast, skipping walk breaks, doing too much in week one — the nine mistakes that stall most new runners, and the specific fix for each.",
+    image: "/guides/running-mistakes.webp",
+    published: "Dec 18, 2026",
+    readMinutes: 8,
+  },
+  {
     href: "/how-many-days-a-week-should-you-work-out",
     category: "Training",
     title: "How Many Days a Week Should a Beginner Work Out? A Realistic Schedule",
