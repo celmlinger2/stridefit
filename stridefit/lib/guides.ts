@@ -154,6 +154,15 @@ export const GUIDES: Guide[] = [
     readMinutes: 8,
   },
   {
+    href: "/how-to-warm-up-before-a-run",
+    category: "Running",
+    title: "How to Warm Up Before a Run (and Cool Down After)",
+    copy: "A five-minute warm-up built on a brisk walk, four simple dynamic moves, and a cool-down walk at the end — no stretching routine or equipment needed.",
+    image: "/guides/warm-up.webp",
+    published: "Dec 22, 2026",
+    readMinutes: 8,
+  },
+  {
     href: "/how-many-days-a-week-should-you-work-out",
     category: "Training",
     title: "How Many Days a Week Should a Beginner Work Out? A Realistic Schedule",
