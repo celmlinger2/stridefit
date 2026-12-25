@@ -154,6 +154,15 @@ export const GUIDES: Guide[] = [
     readMinutes: 8,
   },
   {
+    href: "/what-to-eat-on-rest-days",
+    category: "Nutrition",
+    title: "What to Eat on Rest Days: A Beginner's Guide",
+    copy: "Keep protein steady, do not slash calories, and keep carbs in your meals — a simple rest-day plate with a sample day and the mistakes to skip.",
+    image: "/guides/rest-days.webp",
+    published: "Dec 25, 2026",
+    readMinutes: 8,
+  },
+  {
     href: "/how-to-warm-up-before-a-run",
     category: "Running",
     title: "How to Warm Up Before a Run (and Cool Down After)",
